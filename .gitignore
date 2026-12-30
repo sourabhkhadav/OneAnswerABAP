@@ -12,3 +12,8 @@ archive.zip
 # Local configuration & secrets
 webapp/config.js
 test_ai.js
+
+
+# FIORI_TOOLS_USER=A23AH018
+# FIORI_TOOLS_PASSWORD=hana@123
+# FIORI_TOOLS_CLIENT=800
